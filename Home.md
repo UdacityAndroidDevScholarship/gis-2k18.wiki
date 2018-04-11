@@ -1,1 +1,1 @@
-Welcome to the gis-2k18 wiki!
+Welcome to the GIS-2k18 wiki!
