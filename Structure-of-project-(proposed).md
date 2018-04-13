@@ -1,12 +1,8 @@
 
-
-
-
 ```
-
 app\
 
-    models\
+    db\
       (All shared database files, If any)
 
     service\
@@ -29,7 +25,7 @@ app\
 
     module1\ (one Directory for each module)
 
-      models\
+      db\
           (All database files RELATED TO THIS module1, If any)
 
       services\
@@ -43,7 +39,7 @@ app\
     module2\
       .....
     ..
-    configuration(,If any)
+    configuration files(If any)
 
 ```
 
