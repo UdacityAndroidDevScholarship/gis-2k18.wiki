@@ -46,6 +46,53 @@
 7.	**Settings:** In settings we have FAQ and other stuff. 
 
 
+## Members Fragment
+<img src="https://github.com/UdacityAndroidDevScholarship/gis-2k18/blob/master/App%20UI/Member%20Fragment%20Screenshot.png" width="150" height="250">
+
+
+<img src="https://github.com/UdacityAndroidDevScholarship/gis-2k18/blob/master/App%20UI/Phase1Activity%20Screenshot.png" width="150" height="250">
+
+
+> 1.	MembersFragment.java
+> 2.	Phase1Activity.java
+> 3.	Phase2Activity.java
+
+
+**Developer Manual :**
+1.	Two Buttons are added phase 1 and phase 2 in MembersFragment.java
+2.	Recycler View is used to load data of all the members of phase1 in Phase1Activity.java
+3.	Recycler View is used to load data of all the members of phase2 in Phase2Activity.java
+
+
+## Profile Activity
+<img src="https://github.com/UdacityAndroidDevScholarship/gis-2k18/blob/master/App%20UI/Profile%20AboutFragment%20Screenshot.png" width="150" height="250">
+
+<img src="https://github.com/UdacityAndroidDevScholarship/gis-2k18/blob/master/App%20UI/Profile%20GIS%20Fragment%20Screenshot.png" width="150" height="250">
+
+<img src="https://github.com/UdacityAndroidDevScholarship/gis-2k18/blob/master/App%20UI/Profile%20ProjectsFragment%20Screenshot.png" width="150" height="250">
+
+> 1.	ProfileActivity.java
+> 2.	ProfileAboutFragment.java
+> 3.	ProfileGISFragment.java
+> 4.	ProfileProjectsFragment.java
+
+**Developer Manual :**
+     Collapsing Toolbar layout is used. Tab layout and viewpager with fragments is used for 3 tabs.
+
+**User Manual :**
+   User can switch between the 3 tabs and see the details of that member. 
+ This activity has all the info related to the community member and also his work done outside and inside Google India Scholarship programme
+This activity will consist of mainly 3 tabs namely :
+1. **About:**
+It consists of all the details of the community member like a short description, emails, GitHub links and other social media links, Skills, Address and all other basic info
+2. **GIS:**
+This contains all the stories, posts, challenges, projects the community member has done in Google India Scholarship in phase 1 and phase 2
+3. **Projects:**
+It contains all the projects of the community member outside Google India Scholarship Programme can switch between the 3 tabs and see the details of that member.  
+
+
+
+
 
 
 
