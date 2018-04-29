@@ -63,6 +63,12 @@
 2.	Recycler View is used to load data of all the members of phase1 in Phase1Activity.java
 3.	Recycler View is used to load data of all the members of phase2 in Phase2Activity.java
 
+**User Manual:** 
+       When clicked on this we show the 2 rectangular boxes one for phase 1 and other for phase 2. When clicked on one of the rectangular boxes we show the list of all students selected for the particular phase of the course.
+
+ When clicked on _**See more**_ it is directed to **ProfileActivity.java** 
+
+
 
 ## Profile Activity
 <img src="https://github.com/UdacityAndroidDevScholarship/gis-2k18/blob/master/App%20UI/Profile%20AboutFragment%20Screenshot.png" width="150" height="250">
@@ -112,7 +118,8 @@ It contains all the projects of the community member outside Google India Schola
 
 **Developer Manual:**
        Recycler view is used to load all the projects.
-**User Manual: ** 
+
+**User Manual:** 
        This fragment consists of all the collaborative projects and when clicked on one of the items a detailed description of the project is showed including the mods , co-mods and the contributors and also a github link of the project is shown.
 
 ## Challenges Fragment
@@ -122,7 +129,8 @@ It contains all the projects of the community member outside Google India Schola
 
 **Developer Manual:**
        Recycler view is used to load all the challenges.
-**User Manual:  **
+
+**User Manual:**
           All the challenges completed by the GIS recipients are displayed here.
 
 
