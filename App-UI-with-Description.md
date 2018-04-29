@@ -4,14 +4,48 @@
 
                                            SignInActivity.java
 
-**Developer Manual :**
+**Developer Manual:**
    Firebase Authentication is used for login and register purposes.
 
-**User Manual :**  _**Sign In is optional**_
+**User Manual _(Sign In is optional)_ :**
          Any recipient of Google India Scholarships can sign into the app using their username and the password with which they have registered.(Authenticated User
        The ones who are not recipients of Google India Scholarship need not sign in. They can just view the app i.e. a guest user.
-
 
 **Authenticated User vs Guest User:**
       An authenticated user can edit his profile, projects, challenges and all the data he has submitted at the first time login of the app.
      A Guest User has all the benefits of an authenticated user except one thing. A guest user will not be able to add any details about him/her because he is not a GIS recipient thereby he cannot edit any details too.
+
+## Main Screen 
+<img src="https://github.com/UdacityAndroidDevScholarship/gis-2k18/blob/master/App%20UI/Spinner%20UI%20Screenshot.png" width="150" height="250">
+
+
+                                           MainActivity.java
+
+**Developer Manual:**
+   Navigation Drawer is used to populate all the items displayed in the left screen. A spinner is used to populate the 4 courses
+1.	Android Developer Basic
+2.	Android Developer Intermediate
+3.	 Web Developer Basic
+4.	Web Developer Intermediate
+ On selection of spinner item, data is fetched from firebase.
+
+**User Manual:**
+        The user can select any one of the 4 categories in the spinner and the corresponding data is fetched from firebase.
+
+## Navigation Drawer
+<img src="https://github.com/UdacityAndroidDevScholarship/gis-2k18/blob/master/App%20UI/Navigation%20Drawer%20Screenshot.png" width="150" height="250">
+
+                                 Navigation Items Description
+
+1.	**Members:** When clicked on this we show the 2 rectangular boxes one for phase 1 and other for phase 2. When clicked on one of the rectangular boxes we show the list of all students selected for the particular phase of the course. A user can see their profile (if the participant feels ok to share his information). In the profile, we will have links to their GitHub account, links to their Google India scholarship stories, links to the apps they have developed and even the images of the challenges they have done like profile challenge, copy layout challenge and much more stuff can be added there!! Here will just put the links
+2.	**GIS Stories:** ‎Here we will display the Stories of all participants and the best among them will be on the top.
+3.	**‎Projects:** In this there will be a list of all projects (collaborative projects) explained briefly and we will have links to it.
+4.	‎**Challenges:** We will show a list of all challenges like copy layout challenge, profile challenge and when clicked on them, we will showcase the best of the entries in that challenge.
+5.	‎**Quizzes:** This will contain all the quizzes that have been created in GIS 2k18. We will design a quiz in android with the same questions in google forms. Users can attempt them and learn. We will also say they these are all quizzes created in GIS 2k18.
+6.	**‎Community:** Here anybody is free to ask any question related to Google India scholarship and the community will answer them.
+7.	**Settings:** In settings we have FAQ and other stuff. 
+
+
+
+
+
