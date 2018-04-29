@@ -91,6 +91,44 @@ This contains all the stories, posts, challenges, projects the community member 
 It contains all the projects of the community member outside Google India Scholarship Programme can switch between the 3 tabs and see the details of that member.  
 
 
+## Stories Fragment
+<img src="https://github.com/UdacityAndroidDevScholarship/gis-2k18/blob/master/App%20UI/StoriesFragment%20Screenshot.png" width="150" height="250">
+
+                                      StoriesFragment.java
+
+**Developer Manual:**
+     Two recycler views are used. One for featured stories and other for all the stories.
+
+**User Manual:** 
+1. **Featured:**
+       All the featured stories of the GIS recipients are displayed here.
+2. **All Stories:**
+       All the stories of the GIS recipients are displayed here.
+
+## Projects Fragment
+<img src="https://github.com/UdacityAndroidDevScholarship/gis-2k18/blob/master/App%20UI/ProjectsFragment%20Screenshot.png" width="150" height="250">
+
+                                      ProjectsFragment.java
+
+**Developer Manual:**
+       Recycler view is used to load all the projects.
+**User Manual: ** 
+       This fragment consists of all the collaborative projects and when clicked on one of the items a detailed description of the project is showed including the mods , co-mods and the contributors and also a github link of the project is shown.
+
+## Challenges Fragment
+<img src="https://github.com/UdacityAndroidDevScholarship/gis-2k18/blob/master/App%20UI/Challenges%20Fragment%20Screenshot.png" width="150" height="250">
+
+                                      ChallengesFragment.java
+
+**Developer Manual:**
+       Recycler view is used to load all the challenges.
+**User Manual:  **
+          All the challenges completed by the GIS recipients are displayed here.
+
+
+
+
+
 
 
 
